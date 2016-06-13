@@ -84,7 +84,7 @@ Separating arguments with a space will perform an AND match, and separating them
 The retrieved info can be used to obtain the sample's audio data. Simply append the sample's file to the api location:
 
 ```
-GET /api/samples/loop/de%20huilende%20rappers/boutjes%20moertjes%20stekkertjes%20snoertjes.ogg
+GET /api/samples/loop/yoshi's%20island.ogg
 ```
 
 Example output:
