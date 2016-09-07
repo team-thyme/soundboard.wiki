@@ -1,5 +1,5 @@
 Welcome to the soundboard wiki!
-Sadly random text is not supported here, so user your vivid fantasy to fill in the below box with a random text that would fit the soundboard.
+Sadly random text is not supported here, so use your vivid fantasy to fill in the below box with a random text that would fit the soundboard.
 
     ​
 
